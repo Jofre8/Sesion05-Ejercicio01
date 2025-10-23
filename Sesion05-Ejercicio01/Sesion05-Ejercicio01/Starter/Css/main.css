@@ -1,0 +1,118 @@
+:root {
+  --primary-color: #EA5D40;
+  --second-color: #FCEEEB;
+  --third-color: #752E20;
+  --fourth-color: #2E120C;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: var(--second-color);
+}
+
+nav#horizontal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 3.5rem;
+  background-color: var(--third-color);
+  display: flex;
+  align-items: center;
+  padding: 0 1rem;
+  z-index: 10;
+}
+
+nav#horizontal ul {
+  list-style: none;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  width: 100%;
+}
+
+nav#horizontal li#logo {
+  margin-right: auto;
+  height: 100%;
+}
+
+nav#horizontal li#logo img {
+  max-width: 80%;
+  max-height: 80%;
+  height: auto;
+  width: auto;
+}
+
+nav#horizontal li a {
+  color: var(--second-color);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  width: 3.5rem;
+  cursor: pointer;
+  text-decoration: none;
+  border: none;
+  transition: background-color 0.3s ease;
+}
+
+nav#horizontal li:hover {
+  background-color: var(--fourth-color);
+}
+
+span.material-icons {
+  font-size: 2rem;
+  line-height: 1;
+}
+
+nav#vertical {
+  position: fixed;
+  top: 3.5rem;
+  left: 0;
+  width: 80px;
+  height: calc(100vh - 3.5rem);
+  background-color: var(--third-color);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding-top: 1rem;
+  gap: 2rem;
+}
+
+nav#vertical li#logo img {
+  max-width: 80%;
+  max-height: 80%;
+  height: auto;
+  width: auto;
+}
+
+nav#vertical ul {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  align-items: center;
+  width: 100%;
+}
+
+nav#vertical li a {
+  color: var(--second-color);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  cursor: pointer;
+  text-decoration: none;
+  border: none;
+  transition: background-color 0.3s ease;
+}
+
+nav#vertical li:hover {
+  background-color: var(--fourth-color);
+}
